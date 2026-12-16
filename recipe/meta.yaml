@@ -4,7 +4,7 @@
 
 package:
   name: r-ccremover
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -13,7 +13,7 @@ source:
   sha256: cf0e01843aa8e8adef462abffbd84080fe78182ea0b3a9448c04a4f290a70d9f
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
